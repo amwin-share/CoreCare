@@ -5,7 +5,6 @@
 Egna verktyg för att hålla en Mac säker och ren, utan att köpa ett städprogram.
 CoreCare for Mac är tio verktyg för Terminalen och en Mac-app (SwiftUI) som kör samma skript i ett eget fönster.
 
-<!-- SKÄRMBILD: lägg en bild av CoreCare i docs/skarmbild.png och ta bort den här kommentaren. -->
 ![CoreCare for Mac: översikten](docs/skarmbild.png)
 
 ## Varför jag byggde det
