@@ -59,10 +59,10 @@ struct Toppfalt: View {
     var body: some View {
         HStack(spacing: 12) {
             Rectangle().fill(Tema.kant).frame(width: 1, height: 16)
-            Text("CoreCare  ·  \(data.datornamn)")
+            Text("CoreCare   \(data.datornamn)")
                 .foregroundColor(Tema.beige)
             Spacer()
-            Text("\(data.chip) · \(data.minneGB) GB · macOS \(data.macos)")
+            Text("\(data.chip)   \(data.minneGB) GB   macOS \(data.macos)")
                 .foregroundColor(Tema.gra)
             HStack(spacing: 6) {
                 Circle().fill(data.allaOK ? Tema.gron : Tema.gul).frame(width: 7, height: 7)
