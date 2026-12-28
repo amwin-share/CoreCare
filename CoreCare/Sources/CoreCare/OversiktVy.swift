@@ -18,9 +18,10 @@ struct OversiktVy: View {
         data.cacheKB.map { lasbar(kb: $0) } ?? "..."
     }
 
-    private var senastText: String {
-        guard let d = data.senast else { return "" }
-        return "  ·  KOLLAD \(d.formatted(date: .omitted, time: .shortened))"
+    private var senastText: Text {
+        guard let d = data.senast else { return Text("") }
+        return Text("   Senast synkad: \(d.formatted(date: .omitted, time: .shortened))")
+            .foregroundColor(Tema.gra)
     }
 
     var body: some View {
@@ -35,7 +36,7 @@ struct OversiktVy: View {
                         Text(rubrik)
                             .font(Tema.rubrik(56))
                             .foregroundColor(Tema.beige)
-                        Text("\(data.skyddOK) av \(data.skydd.count) skydd är påslagna. \(Int(data.ledigGB)) GB ledigt på disken. Cachen tar \(cacheText).")
+                        Text("\(data.skyddOK) av \(data.skydd.count) är aktiverade. \(Int(data.ledigGB)) GB ledigt på disken. Cachen tar \(cacheText).")
                             .font(.system(size: 14))
                             .foregroundColor(Tema.text)
                     }
@@ -115,7 +116,7 @@ struct OversiktVy: View {
 
         return Kort {
             Text("Macintosh HD: lagring").font(.system(size: 20)).foregroundColor(Tema.beige)
-            Text("\(Int(total - data.ledigGB)) GB använt · \(Int(data.ledigGB)) GB ledigt")
+            Text("\(Int(total - data.ledigGB)) GB använt, \(Int(data.ledigGB)) GB ledigt")
                 .font(Tema.mono(11)).foregroundColor(Tema.gra).padding(.top, 4)
             GeometryReader { geo in
                 HStack(spacing: 0) {
@@ -129,7 +130,7 @@ struct OversiktVy: View {
             .padding(.top, 20)
             HStack(spacing: 20) {
                 etikett(Tema.bla, "Använt")
-                etikett(Tema.gul, "Cache · \(cacheText)")
+                etikett(Tema.gul, "Cache \(cacheText)")
                 etikett(Tema.kant, "Ledigt")
             }
             .padding(.top, 14)
@@ -149,7 +150,7 @@ struct OversiktVy: View {
     private var skyddsrutor: some View {
         Kort {
             Text("Macens skydd").font(.system(size: 20)).foregroundColor(Tema.beige)
-            Text("LÄSER BARA · ÄNDRAR INGET").font(Tema.mono(11)).foregroundColor(Tema.gra).padding(.top, 4)
+            Text("LÄSER BARA, ÄNDRAR INGET").font(Tema.mono(11)).foregroundColor(Tema.gra).padding(.top, 4)
             LazyVGrid(columns: [GridItem(.flexible(), spacing: 14), GridItem(.flexible())], spacing: 14) {
                 ForEach(data.skydd) { s in
                     VStack(alignment: .leading, spacing: 6) {
