@@ -39,7 +39,7 @@ Projektet är designat och byggt med hjälp av AI (Claude). Jag bestämde vad ve
 | 9 | `halsokoll.sh` | Hälsokoll: batteriets skick och laddcykler, diskens självtest (SMART) och lediga plats, senaste Time Machine-kopian och dagar sedan omstart. Kan öppna rätt sida i Systeminställningar. | Nej |
 | 10 | `papperskorg.sh` | Papperskorgen: visar storlek, antal och de 10 största sakerna. Tömmer via Finder, men bara efter `ja` två gånger. Obs: en tömd papperskorg går inte att ångra. | Ja, efter `ja` två gånger |
 
-`macvard.sh` är menyn som samlar alla tio.
+`corecare.sh` är menyn som samlar alla tio.
 
 ## Krav
 
@@ -54,7 +54,7 @@ Projektet är designat och byggt med hjälp av AI (Claude). Jag bestämde vad ve
 
 ```bash
 cd ~/Documents/07_Kodprojekt/Corecare
-bash macvard.sh
+bash corecare.sh
 ```
 
 Välj en siffra och tryck Enter. Menyn hittar skripten i sin egen mapp, så den fungerar var mappen än ligger.
@@ -102,7 +102,7 @@ Dubbelklicka på `CoreCare/Package.swift` och tryck på ▶ (Cmd + R).
 
 ```
 Corecare/
-├── macvard.sh          meny
+├── corecare.sh         meny
 ├── sakerhetskoll.sh
 ├── behorigheter.sh
 ├── cachestad.sh
@@ -166,7 +166,7 @@ The project was designed and built with the help of AI (Claude). I decided what 
 | 9 | `halsokoll.sh` | Health check: battery condition and cycle count, disk self-test (SMART) and free space, latest Time Machine backup and days since restart. Can open the right System Settings page. | No |
 | 10 | `papperskorg.sh` | Trash: shows size, item count and the 10 largest items. Empties via Finder, but only after `ja` twice. Note: emptying the Trash cannot be undone. | Yes, after `ja` twice |
 
-`macvard.sh` is the menu that ties all ten together.
+`corecare.sh` is the menu that ties all ten together.
 
 ## Requirements
 
@@ -181,7 +181,7 @@ The project was designed and built with the help of AI (Claude). I decided what 
 
 ```bash
 cd ~/Documents/07_Kodprojekt/Corecare
-bash macvard.sh
+bash corecare.sh
 ```
 
 Pick a number and press Enter. The menu finds the scripts in its own folder, so it works wherever the folder is.

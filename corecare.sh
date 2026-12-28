@@ -5,7 +5,7 @@
 #  Du väljer med en siffra och trycker Enter.
 #
 #  Kör så här i Terminalen:
-#     bash ~/Documents/07_Kodprojekt/Corecare/macvard.sh
+#     bash ~/Documents/07_Kodprojekt/Corecare/corecare.sh
 #
 #  Menyn själv ändrar ingenting. Bara val 4, 6, 7, 8 och 10 kan ändra
 #  något, och då frågar skriptet dig först.
@@ -17,7 +17,7 @@ GRA="\033[90m"
 FET="\033[1m"
 NOLL="\033[0m"
 
-# Mappen där macvard.sh ligger. Där ska de andra skripten också ligga.
+# Mappen där corecare.sh ligger. Där ska de andra skripten också ligga.
 MAPP="$(cd "$(dirname "$0")" && pwd)"
 
 # Kör ett skript i samma mapp. Säger till om filen saknas.
