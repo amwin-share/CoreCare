@@ -5,7 +5,7 @@
 #  Skriptet ÄNDRAR INGENTING; det bara läser och rapporterar.
 #
 #  Kör så här i Terminalen:
-#     bash ~/Documents/07_Kodprojekt/MacVard/sakerhetskoll.sh
+#     bash ~/Documents/07_Kodprojekt/Corecare/sakerhetskoll.sh
 # ==========================================================
 
 # --- Färger för snyggare utskrift ---

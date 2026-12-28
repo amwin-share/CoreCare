@@ -1,6 +1,6 @@
 #!/bin/bash
 # ==========================================================
-#  Amandas avinstallerare  (MacVård, Etapp 2)
+#  Amandas avinstallerare  (CoreCare, Etapp 2)
 #  Hittar en app och allt den lämnar efter sig:
 #  inställningar, cache, bakgrundsprogram och behörigheter.
 #
@@ -9,8 +9,8 @@
 #  3. Papperskorgen går att ångra (högerklick > Lägg tillbaka).
 #
 #  Kör så här i Terminalen:
-#     bash ~/Documents/07_Kodprojekt/MacVard/avinstallera.sh
-#     bash ~/Documents/07_Kodprojekt/MacVard/avinstallera.sh cleanmymac
+#     bash ~/Documents/07_Kodprojekt/Corecare/avinstallera.sh
+#     bash ~/Documents/07_Kodprojekt/Corecare/avinstallera.sh cleanmymac
 # ==========================================================
 
 GRON="\033[32m"

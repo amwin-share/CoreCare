@@ -1,12 +1,12 @@
 #!/bin/bash
 # ==========================================================
-#  Amandas hälsokoll  (MacVård, Etapp 5)
+#  Amandas hälsokoll  (CoreCare, Etapp 5)
 #  Kollar hur Macen mår: batteriet, disken, säkerhetskopian
 #  (Time Machine) och hur länge sedan Macen startades om.
 #  Skriptet ÄNDRAR INGENTING; det bara läser och visar.
 #
 #  Kör så här i Terminalen:
-#     bash ~/Documents/07_Kodprojekt/MacVard/halsokoll.sh
+#     bash ~/Documents/07_Kodprojekt/Corecare/halsokoll.sh
 # ==========================================================
 
 GRON="\033[32m"

@@ -6,7 +6,7 @@
 #  Skriptet ÄNDRAR INGENTING; det bara läser och visar.
 #
 #  Kör så här i Terminalen:
-#     bash ~/Documents/07_Kodprojekt/MacVard/behorigheter.sh
+#     bash ~/Documents/07_Kodprojekt/Corecare/behorigheter.sh
 #
 #  Nytt i version 2:
 #   • Fungerar på nya macOS, där listan för kamera och mikrofon

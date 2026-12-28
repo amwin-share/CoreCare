@@ -1,9 +1,9 @@
-# MacVård + CoreCare for Mac
+# CoreCare for Mac
 
 **Svenska** · [English below](#english)
 
 Egna verktyg för att hålla en Mac säker och ren, utan att köpa ett städprogram.
-MacVård är tio verktyg för Terminalen. CoreCare for Mac är en Mac-app (SwiftUI) som kör samma skript i ett eget fönster.
+CoreCare for Mac är tio verktyg för Terminalen och en Mac-app (SwiftUI) som kör samma skript i ett eget fönster.
 
 <!-- SKÄRMBILD: lägg en bild av CoreCare i docs/skarmbild.png och ta bort den här kommentaren. -->
 ![CoreCare for Mac: översikten](docs/skarmbild.png)
@@ -53,7 +53,7 @@ Projektet är designat och byggt med hjälp av AI (Claude). Jag bestämde vad ve
 ## Kom igång: menyn i Terminalen
 
 ```bash
-cd ~/Documents/07_Kodprojekt/MacVard
+cd ~/Documents/07_Kodprojekt/Corecare
 bash macvard.sh
 ```
 
@@ -62,12 +62,12 @@ Varje skript går också att köra för sig, till exempel `bash sakerhetskoll.sh
 
 ## Kom igång: appen CoreCare
 
-**Viktigt:** appen letar efter skripten i `~/Documents/07_Kodprojekt/MacVard`. Lägg mappen där.
+**Viktigt:** appen letar efter skripten i `~/Documents/07_Kodprojekt/Corecare`. Lägg mappen där.
 
 ### Bygg appen utan Xcode
 
 ```bash
-cd ~/Documents/07_Kodprojekt/MacVard/CoreCare
+cd ~/Documents/07_Kodprojekt/Corecare/CoreCare
 bash bygg-app.sh
 open CoreCare.app
 ```
@@ -101,7 +101,7 @@ Dubbelklicka på `CoreCare/Package.swift` och tryck på ▶ (Cmd + R).
 ## Mappar
 
 ```
-MacVard/
+Corecare/
 ├── macvard.sh          meny
 ├── sakerhetskoll.sh
 ├── behorigheter.sh
@@ -131,7 +131,7 @@ MacVard/
 # English
 
 My own tools for keeping a Mac secure and clean, instead of buying a cleaner app.
-MacVård ("Mac care") is ten Terminal tools. CoreCare for Mac is a macOS app (SwiftUI) that runs the same scripts in its own window.
+CoreCare for Mac is ten Terminal tools and a macOS app (SwiftUI) that runs the same scripts in its own window.
 
 ![CoreCare for Mac: overview](docs/skarmbild.png)
 
@@ -180,7 +180,7 @@ The project was designed and built with the help of AI (Claude). I decided what 
 ## Getting started: the Terminal menu
 
 ```bash
-cd ~/Documents/07_Kodprojekt/MacVard
+cd ~/Documents/07_Kodprojekt/Corecare
 bash macvard.sh
 ```
 
@@ -189,12 +189,12 @@ Each script can also run on its own, for example `bash sakerhetskoll.sh`.
 
 ## Getting started: the CoreCare app
 
-**Important:** the app looks for the scripts in `~/Documents/07_Kodprojekt/MacVard`. Put the folder there.
+**Important:** the app looks for the scripts in `~/Documents/07_Kodprojekt/Corecare`. Put the folder there.
 
 ### Build the app without Xcode
 
 ```bash
-cd ~/Documents/07_Kodprojekt/MacVard/CoreCare
+cd ~/Documents/07_Kodprojekt/Corecare/CoreCare
 bash bygg-app.sh
 open CoreCare.app
 ```

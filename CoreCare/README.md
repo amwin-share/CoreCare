@@ -1,9 +1,9 @@
 # CoreCare for Mac
 
-En Mac-app i SwiftUI som kör MacVård-skripten i ett eget fönster.
+En Mac-app i SwiftUI som kör CoreCare-skripten i ett eget fönster.
 Se [README i huvudmappen](../README.md) för alla verktyg och hur de fungerar.
 
-*A SwiftUI macOS app that runs the MacVård scripts in its own window. See the [main README](../README.md#english).*
+*A SwiftUI macOS app that runs the CoreCare scripts in its own window. See the [main README](../README.md#english).*
 
 ## Bygg och starta
 
@@ -20,7 +20,7 @@ Första gången tar det ungefär en minut.
 ## Bra att veta
 
 * Kräver macOS 14 eller nyare.
-* Skripten måste ligga i `~/Documents/07_Kodprojekt/MacVard`.
+* Skripten måste ligga i `~/Documents/07_Kodprojekt/Corecare`.
 * Grön knapp = visar bara. Gul knapp = kan ändra något, frågar först.
 * För Behörigheter: ge **CoreCare** (eller Xcode, om du kör därifrån) Full skivåtkomst i Systeminställningar > Integritet och säkerhet.
 * Bygger du om appen kan macOS behöva få Full skivåtkomst igen.

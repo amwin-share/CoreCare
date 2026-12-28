@@ -8,8 +8,8 @@
 #  och innehålla spår av vad du gjort.
 #
 #  Kör så här i Terminalen:
-#     bash ~/Documents/07_Kodprojekt/MacVard/cachestad.sh            (visar bara, raderar inget)
-#     bash ~/Documents/07_Kodprojekt/MacVard/cachestad.sh --rensa    (frågar och raderar sedan)
+#     bash ~/Documents/07_Kodprojekt/Corecare/cachestad.sh            (visar bara, raderar inget)
+#     bash ~/Documents/07_Kodprojekt/Corecare/cachestad.sh --rensa    (frågar och raderar sedan)
 # ==========================================================
 
 # --- Färger ---

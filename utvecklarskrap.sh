@@ -1,6 +1,6 @@
 #!/bin/bash
 # ==========================================================
-#  Amandas utvecklarskräp  (MacVård, Etapp 5)
+#  Amandas utvecklarskräp  (CoreCare, Etapp 5)
 #  Utvecklarskräp = filer som programmeringsverktyg lämnar
 #  efter sig: Xcode-byggen, simulatorer och liknande.
 #  De byggs upp igen av sig själva när de behövs.
@@ -12,7 +12,7 @@
 #  precis som i cachestädaren. De byggs upp igen.
 #
 #  Kör så här i Terminalen:
-#     bash ~/Documents/07_Kodprojekt/MacVard/utvecklarskrap.sh
+#     bash ~/Documents/07_Kodprojekt/Corecare/utvecklarskrap.sh
 # ==========================================================
 
 GRON="\033[32m"

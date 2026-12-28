@@ -1,11 +1,11 @@
 #!/bin/bash
 # ==========================================================
-#  Amandas MacVård  (meny)
-#  Samlar alla MacVård-verktyg i en meny.
+#  Amandas CoreCare  (meny)
+#  Samlar alla CoreCare-verktyg i en meny.
 #  Du väljer med en siffra och trycker Enter.
 #
 #  Kör så här i Terminalen:
-#     bash ~/Documents/07_Kodprojekt/MacVard/macvard.sh
+#     bash ~/Documents/07_Kodprojekt/Corecare/macvard.sh
 #
 #  Menyn själv ändrar ingenting. Bara val 4, 6, 7, 8 och 10 kan ändra
 #  något, och då frågar skriptet dig först.
@@ -39,7 +39,7 @@ vanta() {
 
 while true; do
   clear
-  printf "${FET}🛠️  Amandas MacVård${NOLL}\n"
+  printf "${FET}🛠️  Amandas CoreCare${NOLL}\n"
   printf "${GRA}macOS %s${NOLL}\n\n" "$(sw_vers -productVersion 2>/dev/null)"
   printf "  ${FET}1${NOLL}  Säkerhetskoll        ${GRA}(visar bara)${NOLL}\n"
   printf "  ${FET}2${NOLL}  Behörighetskoll      ${GRA}(visar bara)${NOLL}\n"

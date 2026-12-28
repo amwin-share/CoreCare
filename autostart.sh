@@ -1,6 +1,6 @@
 #!/bin/bash
 # ==========================================================
-#  Amandas autostart-koll  (MacVård, Etapp 2)
+#  Amandas autostart-koll  (CoreCare, Etapp 2)
 #  Visar program som startar automatiskt när Macen startar
 #  eller när du loggar in. Apples egna program visas inte.
 #
@@ -9,7 +9,7 @@
 #  först, och filen flyttas bara undan. Den går att få tillbaka.
 #
 #  Kör så här i Terminalen:
-#     bash ~/Documents/07_Kodprojekt/MacVard/autostart.sh
+#     bash ~/Documents/07_Kodprojekt/Corecare/autostart.sh
 # ==========================================================
 
 # Visar hemmappen som ~ så att sökvägen blir kortare

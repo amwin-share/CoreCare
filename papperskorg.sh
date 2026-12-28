@@ -1,12 +1,12 @@
 #!/bin/bash
 # ==========================================================
-#  Amandas papperskorgskoll  (MacVård, Etapp 5)
+#  Amandas papperskorgskoll  (CoreCare, Etapp 5)
 #  Visar hur mycket plats papperskorgen tar och vad som är
 #  störst där. Kan tömma den, men BARA om du skriver ja två
 #  gånger. Obs: en tömd papperskorg går INTE att ångra.
 #
 #  Kör så här i Terminalen:
-#     bash ~/Documents/07_Kodprojekt/MacVard/papperskorg.sh
+#     bash ~/Documents/07_Kodprojekt/Corecare/papperskorg.sh
 # ==========================================================
 
 GRON="\033[32m"

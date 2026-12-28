@@ -1,12 +1,12 @@
 #!/bin/bash
 # ==========================================================
-#  Amandas stora filer  (MacVård, Etapp 2)
+#  Amandas stora filer  (CoreCare, Etapp 2)
 #  Visar de 20 största filerna i hemmappen och gamla saker
 #  i Hämtade filer. Skriptet RADERAR INGENTING.
 #  Du kan öppna en fil i Finder och själv dra den till papperskorgen.
 #
 #  Kör så här i Terminalen:
-#     bash ~/Documents/07_Kodprojekt/MacVard/storafiler.sh
+#     bash ~/Documents/07_Kodprojekt/Corecare/storafiler.sh
 # ==========================================================
 
 # Visar hemmappen som ~ så att sökvägen blir kortare

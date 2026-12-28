@@ -3,7 +3,7 @@ import SwiftUI
 // Var skripten ligger.
 enum Installningar {
     static let skriptMapp = URL(fileURLWithPath: NSHomeDirectory())
-        .appendingPathComponent("Documents/07_Kodprojekt/MacVard")
+        .appendingPathComponent("Documents/07_Kodprojekt/Corecare")
 }
 
 // Grön eller gul, enligt Amandas färgregel.
@@ -15,7 +15,7 @@ enum Lage: Hashable {
     var etikett: String { self == .visar ? "VISAR BARA" : "KAN ÄNDRA, FRÅGAR FÖRST" }
 }
 
-// Ett verktyg = ett av skripten i MacVard-mappen.
+// Ett verktyg = ett av skripten i Corecare-mappen.
 struct Verktyg: Identifiable, Hashable {
     let id: String
     let nummer: String
